@@ -1,0 +1,327 @@
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+          
+        }
+        nav{
+            height: 190px;
+            width: 100%;
+            display: flex;
+            display: inline-block;
+            box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+            background-color: black;
+            
+            
+        }
+       .topheading{
+            height: 35px;
+            width: 100%;
+            background-color: rgb(255,89,43);
+            display: flex;
+            align-items: center;
+            
+        }
+        .mailphonenumber{
+            height: 20px;
+            width: 500px;
+            margin-left: 200px;
+        }
+        .mailphonenumber>p{
+            color: white;
+            font-size: 15px
+
+        }
+        .mailphonenumber>p>span{
+            margin-left: 20px;
+        }
+        .namesection{
+            height: 142px;
+            width: 85%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+        }
+        .logo{
+            height: 130px;
+            width: 130px;
+            margin: auto;
+            margin-left: 10px;
+            margin-bottom: 0%;
+            
+            
+        }
+        .logo>img{
+            width: 100%;
+            height: 100%;
+        }
+        .section{
+            height: auto;
+            width: auto;
+
+            margin: auto;
+            margin-right: 20px;
+        }
+        .section>ul{
+            display: flex;
+           
+        }
+        .section>ul>li{
+            margin-right: 35px;
+            /* color: rgb(255,89,43); */
+            color: white;
+            display: block;
+            font-weight: 700;
+            font-size: 14px;
+
+        }
+          .section>ul>li:hover{
+            margin-right: 35px;
+            color: rgb(255,89,43);
+            text-decoration: underline;
+        }
+        main{
+            height: auto;
+            width: 100%;
+           
+        }
+        main>.image{
+            height: auto;
+            width: 100%;
+            /* border: 3px solid blue; */
+            text-align: center;
+        }
+        .image>img{
+            width: 100%;
+            /* height: 100%; */
+            
+        }
+        .text{
+            height: auto;
+            width: 83%;
+            /* border: 5px solid wheat; */
+            position: absolute;
+            top: 44%;
+            left: 10%;   
+        }
+        .text>.changeworld>h1{
+            font-size: 95px;
+            color: white;
+            text-align: start;
+            font-family: "Outfit", sans-serif;
+        }
+        .text>.ptage{
+            margin-top: 13px;
+        }
+        .text>.ptage>p{
+            color: white;
+            text-align: start;
+            font-size: 18px;
+            font-family: sans-serif;
+            
+        }
+        .text>.button{
+            margin-top: 25px;
+            text-align: start;
+        }
+        .text>.button>button,.lbtn{
+            height: 58px;
+            width: 177px;
+            font-size: 14px;
+           background-color: rgb(255,89,43);
+           color: white;
+           border: none;
+           cursor: pointer;
+        }
+        .aboutus{
+            height: auto;
+            width: 80%;
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            background-color: white;
+            /* border: 5px solid rgb(255,89,43); */
+            margin: auto;
+        }
+        .aboutus>.childimg{
+            height: auto;
+            width: 100%;
+        }
+        .aboutus>.childimg>img{
+            width: 100%;
+        
+        }
+        .aboutus>.Aboutheading{
+            margin-top: 60px;
+            padding-left: 80px;
+            padding-right: 20px;
+           
+        }
+        .aboutus>.Aboutheading>h4{
+            padding-bottom: 30px;
+            font-size: 20px;
+            letter-spacing: 2px;  
+            font-family: sans-serif;
+            font-weight: 200;
+        }
+        .aboutus>.Aboutheading>h2{
+            padding-bottom: 10px;
+            font-size: 60px;  
+        }
+        .aboutus>.Aboutheading>h5{
+            padding-top: 20px;
+            padding-bottom: 20px;
+            font-size: 20px;
+            font-family: sans-serif;
+        }
+         .aboutus>.Aboutheading>p,p{
+           line-height: 1.8;
+         }
+         .welcomeshecanf{
+            width: 100%;
+            height: auto;
+            border: 1px solid;
+            position: relative;
+            display: flex;
+            justify-content: center;
+         }
+         .welcomeshecanf>img{
+            width: 100%;
+            height: 100%;
+
+         }
+       .welcomeshecanf>.welcometxt{
+            position: absolute;
+            height: auto;
+            width: 80%;
+            bottom: 5.5%;
+            text-align: center;   
+       }
+       .welcometxt>h1{
+          font-size: 90px;
+          color: white;
+          font-family: sans-serif;
+       }
+       .welcometxt>h3{
+         color: white;
+         letter-spacing: 5px;
+         font-weight: 600;
+       }
+       #team{
+        background-color: rgba(0, 0, 0, 0.975);
+       }
+       .teamtxt{
+         background-color: black;
+         color: white;
+         padding-top: 60px;
+         padding-left: 80px;
+         padding-right: 20px;
+       }
+       .teamtxt>h4{
+            padding-bottom: 30px;
+            font-size: 20px;
+            letter-spacing: 2px;  
+            font-family: sans-serif;
+            font-weight: 200;
+       }
+       .teamtxt>h2{
+            padding-bottom: 10px;
+            font-size: 60px;  
+            color: rgb(255,89,43);
+       }
+       .join{
+            height: 58px;
+            width: 177px;
+            font-size: 14px;
+            background-color: rgb(255,89,43);
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 30px;
+            font-family: sans-serif;   
+       }
+       .together{
+         height: 522px;
+         width: 100%;
+         text-align: center;
+         background-color: rgb(38, 32, 30);
+         display: flex;
+         align-items: center;
+         color: white;
+       }
+       .together>.togethertxt{
+         width: 80%;
+         padding-left: 140px;
+         padding-right: 140px;
+         margin: auto;
+       }
+       .together>.togethertxt>h5{
+          font-size: 36px;
+         font-family: "Outfit", sans-serif; 
+       }
+       .together>.togethertxt>h6{
+         padding-top: 60px;
+         font-size: 17px;
+         color: rgb(255,89,43);
+         letter-spacing: 8px;
+         font-weight: 200;
+         
+       }
+       .together>.togethertxt>p{
+          padding-top: 2px;
+          font-size: 16px;
+          font-weight: 500;
+       }
+       footer{
+        height: 368px;
+        width: 100%;
+       }
+       .footerinside{
+         height: auto;
+         width: 80%;
+         margin: auto;
+         margin-top: 20px;
+         display: flex;
+         justify-content: space-between;
+       }
+       .footertxt{
+         padding-top: 25px;
+       }
+       .footertxt>h3{
+         font-size: 68px;
+          font-family: "Outfit", sans-serif; 
+         font-weight: 700;
+       }
+       .footertxt>p{
+        font-family: sans-serif;
+       }
+       .socialmedia{
+         height: 30px;
+         width: 200px;
+         margin-left: 20px;
+         display: flex;
+         margin-top: 10px;
+       }
+       .insta{
+         height: 24px;
+         width: 24px;
+         cursor: pointer;
+        
+       }
+       .linkedin{
+         height: 23px;
+         width: 23px;
+         cursor: pointer;
+         margin-left: 20px;
+       }
+       .footerimg{
+         height: 100%;
+         width: 330px;
+       }
+
+       img{
+        height: 100%;
+        width: 100%;
+       }
+
